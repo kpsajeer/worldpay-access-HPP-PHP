@@ -1,0 +1,20 @@
+# Ignore Composer dependencies
+/vendor/
+
+# Ignore IDE and OS files
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Ignore logs and environment files
+*.log
+.env
+
+# Ignore XAMPP and PHPStorm config
+xampp/
+.phpstorm.meta.php
+
+# Ignore cache
+.cache/
